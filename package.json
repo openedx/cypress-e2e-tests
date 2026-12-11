@@ -18,10 +18,10 @@
     "@babel/eslint-parser": "^7.28.6",
     "@cypress/grep": "^6.0.0",
     "@edx/eslint-config": "^4.4.0",
-    "cypress": "^15.12.0",
+    "cypress": "^15.21.2",
     "cypress-failed-log": "^2.5.0",
     "cypress-file-upload": "^5.0.8",
-    "cypress-mochawesome-reporter": "^4.0.0",
+    "cypress-mochawesome-reporter": "^5.0.0",
     "cypress-wait-until": "^3.0.1",
     "eslint": "^8.57.1",
     "eslint-config-airbnb": "^19.0.4",
@@ -30,7 +30,7 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^4.6.2",
-    "mochawesome": "^7.1.3",
+    "mochawesome": "^8.1.1",
     "mochawesome-merge": "^5.1.1",
     "mochawesome-report-generator": "^6.2.0"
   }
